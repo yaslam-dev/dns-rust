@@ -1,0 +1,21 @@
+[package]
+name = "dns-rust"
+version = "0.1.0"
+edition = "2021"
+description = "A simple DNS query tool written in Rust"
+license = "MIT"
+authors = ["Yasir Aslam <yasiraslaam@proton.me>"]
+
+[[bin]]
+name = "dns-rust"
+path = "src/main.rs"
+
+[lib]
+name = "dns_rust"
+path = "src/lib.rs"
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+
+[dev-dependencies]
+tokio = { version = "1.0", features = ["full"] }
