@@ -17,7 +17,7 @@ A simple and fast DNS query tool written in pure Rust with no unsafe code.
 
 2. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/dns-rust.git
+   git clone https://github.com/yaslam-dev/dns-rust.git
    cd dns-rust
    ```
 
@@ -26,6 +26,13 @@ A simple and fast DNS query tool written in pure Rust with no unsafe code.
    cargo build --release
    cargo install --path .
    ```
+
+   OR
+
+4. Install and Run
+  ```bash
+  cargo test && cargo run -- cloudflare.com A
+  ```
 
 ### Using Cargo
 
@@ -255,7 +262,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - Built with [Rust](https://www.rust-lang.org/)
 - Command-line parsing with [clap](https://github.com/clap-rs/clap)
-- Inspired by the need for a simple, safe DNS query tool
 
 ## Changelog
 
